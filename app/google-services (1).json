@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "35508286802",
+    "project_id": "chatapplabb",
+    "storage_bucket": "chatapplabb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:35508286802:android:ecc2105b2824c13407368b",
+        "android_client_info": {
+          "package_name": "com.example.labchatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnYzBVnmkr2fr4G3DjfdrIkXVwhDBtLQg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
